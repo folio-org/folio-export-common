@@ -70,7 +70,8 @@
         "type": "array",
         "items": {
           "description": "UUID of the piece",
-          "type": "string"
+          "type": "string",
+          "format": "uuid"
         }
       },
       "poLineIds": {

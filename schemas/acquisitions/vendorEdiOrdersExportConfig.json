@@ -79,7 +79,8 @@
         "type": "array",
         "items": {
           "description": "UUID of the PO line",
-          "type": "string"
+          "type": "string",
+          "format": "uuid"
         }
       }
     }
